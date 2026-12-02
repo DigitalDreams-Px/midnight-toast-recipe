@@ -1,3 +1,5 @@
+// Midnight Toast Recipe Contest entry — a late-night cinnamon-sugar treat.
+// Best eaten warm, over the sink, while the kitchen is still dark.
 // Midnight Cinnamon-Sugar Crunch Toast — writes the recipe to /output/entry.txt
 import { mkdirSync, writeFileSync } from "node:fs";
 
